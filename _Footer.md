@@ -1,0 +1,1 @@
+Copyright StopModReposts and BerrySauce 2018
